@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date:30/11/26
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -12,65 +12,28 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1.Open Fusion 360 software, create a new design and select the XY plane to start a sketch.
 
-   Select Sketch > Create Sketch.
+2.Draw the main rectangular body of the camera using the Rectangle tool with the required length, width and height as per the drawing.
 
- ### STEP-2:  Select the Sketch Plane
+3.Use the Extrude command to give the rectangular body the required thickness.
 
-   Select the Front (XZ) Plane
+4.Create a large circular profile on the front face and use Extrude to form the camera lens.
 
-### STEP-3: Create a Rectangle 
+5.Apply the required circular dimensions to the lens and position it at the centre of the front face.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+6.Create a small rectangular button on the top surface using the Rectangle tool and extrude it slightly.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+7.Draw another circular profile on the top surface and extrude it to form the circular control button.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+8.Create the raised sloping rectangular portion on the top of the camera using sketch and extrude operations.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+9.Apply the required dimensions, adjust the positions of all features and use the appropriate sketch and extrusion tools to complete the model.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+10.Finish the design, inspect the final 3D camera model and compare it with the given engineering drawing.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
-
-## OUTPUT
+<img width="625" height="433" alt="2 1 sketch" src="https://github.com/user-attachments/assets/8300c3a2-e2ae-4df7-b26b-329d058df075" />
+<img width="659" height="465" alt="2 1 a3" src="https://github.com/user-attachments/assets/573fc0c1-0c5b-4a61-a261-2ea38edd97a3" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
