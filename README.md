@@ -32,8 +32,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 10.Finish the design, inspect the final 3D camera model and compare it with the given engineering drawing.
 
-<img width="625" height="433" alt="2 1 sketch" src="https://github.com/user-attachments/assets/8300c3a2-e2ae-4df7-b26b-329d058df075" />
-<img width="659" height="465" alt="2 1 a3" src="https://github.com/user-attachments/assets/573fc0c1-0c5b-4a61-a261-2ea38edd97a3" />
+<img width="865" height="542" alt="2 1 sketch" src="https://github.com/user-attachments/assets/20e49df9-74e3-45be-a40f-693d3cae16c0" />
+<img width="1020" height="713" alt="2 1 a3" src="https://github.com/user-attachments/assets/907ea5c1-1504-4a34-83c8-aff080570c10" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
